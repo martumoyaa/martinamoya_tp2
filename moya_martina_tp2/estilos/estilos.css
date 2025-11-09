@@ -1,0 +1,205 @@
+body {
+  background:
+    url("../imagenes/fondo_nuevo.png") center/contain repeat,
+    linear-gradient(90deg, #505261 0%, #272d49 100%);
+
+  /* SACAMOS ESTO: background-attachment: fixed; */
+}
+
+.navbar {
+  background: linear-gradient(90deg, #494b53 0%, #272d49 100%);
+}
+
+.navbar .nav-link, .navbar-brand {
+  color: #ffffff !important;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.navbar-toggler-icon {
+  filter: invert(100%) brightness(200%);
+}
+
+.gifedit {
+  box-shadow: 3px 3px 7px rgb(31, 30, 43);
+  filter: grayscale(95%);
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.gifedit:hover {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}
+
+#trilogia {
+  text-align: justify;
+}
+
+#btnLeerMas {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 2px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
+  font-size: 0.9rem;
+  transition: 0.3s ease-in-out;
+}
+
+#btnLeerMas:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+}
+
+#btnLeerMas::after {
+  content: "Seguir leyendo";
+}
+
+#btnLeerMas:not(.collapsed)::after {
+  content: "Ver menos";
+}
+
+#personajes .card{
+  max-width: 240px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #8b8ea0;
+  box-shadow: 3px 3px 7px #2f313a;
+  transition: transform .25s ease;
+}
+
+#personajes .card-img-top{
+  height: 260px;
+  object-fit: cover;
+  object-position: top;
+}
+
+#personajes .card-body{
+  padding: 0.9rem;
+}
+
+#personajes h3{
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+#personajes .card-text{
+  font-size: 0.95rem;
+  line-height: 1.35;
+  text-align: justify;
+}
+
+#personajes .card:hover{
+  transform: scale(1.03); ; 
+}
+
+.culpmia {
+  background-color: #797b86;
+  text-align: justify;
+  box-shadow: 3px 3px 7px rgb(31, 30, 43);
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.culpmia:hover {
+  transform: scale(1.05);
+}
+
+#peliculas .card-text {
+   font-size: 0.95rem;
+  line-height: 1.35;
+  text-align: justify;
+}
+
+#reseñas .card {
+  background-color: #8b8ea0;
+}
+
+#reseñas .card-text {
+  text-align: justify;
+}
+
+textarea {
+  resize: none;
+}
+
+footer {
+  background-color: #7c7e88;
+  color:#47131b;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.datos {
+  margin: 0;
+  color: #524446;
+  font-size: 0.7em;
+}
+
+@media (max-width: 575.98px){
+
+  #trilogia img {
+    width: 90% !important;
+    float: none !important;
+    margin: 0 auto 1.5rem !important;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  } 
+  
+  #personajes .card{
+    max-width: 250px;
+  }
+  #personajes .card-img-top{
+    height: 240px;
+  }
+
+  #peliculas img {
+    margin-bottom: 1rem !important;
+    width: 100% !important;
+    height: auto !important;
+    display: block;
+    border-radius: 1rem;  
+  }
+
+  #peliculas h3 {
+    margin-top: 0.5rem !important; 
+  }
+
+  #reseñas .card {
+    max-width: 320px;
+    margin: 0 auto;
+    padding: 0.4rem !important;
+    border-radius: 10px;
+  }
+
+  #reseñas .card-body {
+     padding: 0.4rem !important;
+  }
+
+  #reseñas h5.card-title {
+    font-size: 0.95rem !important; 
+  }
+
+  #reseñas .card-text {
+    font-size: 0.90rem; 
+    line-height: 1.3;
+  }
+
+  #reseñas img {
+    width: 32px;
+  }
+
+}
+
+@media (min-width: 1200px){
+  #personajes .card{
+    max-width: 260px;
+  }
+}
